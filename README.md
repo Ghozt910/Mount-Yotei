@@ -16,6 +16,12 @@ Get **Mount-Yotei-v0.1.0b.elf** from the [v0.1.0b beta release](https://github.c
 
 **Beta status:** some features are still experimental. Included menu options do not mean every behavior has passed live testing.
 
+## Loading guide and gameplay showcase
+
+[**Watch the Skylar-narrated showcase on YouTube**](https://youtu.be/4K89vWErdsQ) · [Download the MP4](https://github.com/Ghozt910/Mount-Yotei/releases/download/v0.1.0b/Mount-Yotei-v0.1.0b-Skylar-Showcase.mp4)
+
+This 7:51 video explains loading and controls, then demonstrates character movement, visual effects, inventory choices, weather, cinematic cameras and Spyglass in real PS5 gameplay. Narration: **Cartesia Skylar – Friendly Guide (Sonic 3.6)**. Auto Fight and Ghozt Walker are menu previews here; unfinished features are labelled. The video checksum is included in the release as `Showcase-SHA256SUMS.txt`.
+
 ## What works and what does not
 
 **✅ Confirmed** means observed during development or confirmed by the tester. **🟡 Beta** means implemented but partly tested or limited. **❌ Unfinished** means it should not be relied on as a working feature.
@@ -51,10 +57,11 @@ These results are feature-specific. **The 7.01 report confirms the menu works on
 | --- | --- |
 | PS5 FAT, firmware 7.01 | User reported working on December 14, 2026; detailed feature checks pending |
 | PS5, firmware 10.01 | Live-tested development configuration |
+| PS5 Pro, firmware 13.60 | Menu and selected movement, visual and camera demonstrations recorded December 15, 2026; full feature checks pending |
 | Game title ID | PPSA26344 |
 | Game version | 02.002.000 |
 
-PS5 Pro 13.60 and PS5 Slim 13.60 tests are pending. Other firmware and game builds are **not verified**; the tested versions do not establish support for every version between them. You need an existing compatible homebrew environment, an ELF loader and a running debug service. They are not included in this download.
+PS5 Slim 13.60 tests are pending. The Pro 13.60 showcase verifies selected demonstrations, not every feature. Other firmware and game builds are **not verified**; the tested versions do not establish support for every version between them. You need an existing compatible homebrew environment, an ELF loader and a running debug service. They are not included in this download.
 
 ## Menu sections
 
