@@ -10,12 +10,6 @@ A controller-operated PS5 mod menu for **Ghost of Yōtei**. Customize gameplay, 
 
 *Real gameplay capture from the 10.01 development console, December 14, 2026. The screenshot shows the interface, not verification of every option.*
 
-## Download
-
-Download **Mount-Yotei-v0.1.5b.elf**, its corresponding source ZIP and SHA256SUMS from the [v0.1.5b beta release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.5b).
-
-This update uses tested internal build **0.128**, renamed without changing the binary. The [v0.1.0b release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.0b) remains available.
-
 ## What changed since v0.1.0b
 
 - **Ghost Flowers (NG+):** Inventory → Resources, below Flowers and above Sake. Includes custom amount controls, the 999,999 lock and All resources support. The live menu/balance and offline amount checks passed; currency was not changed during the live check.
@@ -105,3 +99,19 @@ See [CREDITS.md](CREDITS.md), [BUILDING.md](BUILDING.md), [THIRD-PARTY-NOTICES.m
 ## Report a bug
 
 [Open a GitHub bug report](https://github.com/Ghozt910/Mount-Yotei/issues/new?template=bug_report.yml). Include your firmware, console model, game build, reproduction steps and expected/actual behavior. A screenshot or short clip helps; remove private addresses and account details.
+
+## Support
+
+Enjoy my mod menus? ☕ Support my work and help keep the updates coming. Thanks for your support! 👻
+
+[![Support on Ko-fi](assets/ko-fi-support.svg)](https://ko-fi.com/ghozt910)
+
+Scan the QR code to support **Ghozt910** on Ko-fi:
+
+<a href="https://ko-fi.com/ghozt910"><img src="assets/ko-fi-qr.png" alt="Scan to support Ghozt910 on Ko-fi" width="220" height="220"></a>
+
+## Download ELF
+
+Download **Mount-Yotei-v0.1.5b.elf**, its corresponding source ZIP and SHA256SUMS from the [v0.1.5b beta release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.5b).
+
+This update uses tested internal build **0.128**, renamed without changing the binary. The [v0.1.0b release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.0b) remains available.
