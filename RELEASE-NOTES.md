@@ -1,8 +1,8 @@
-# Mount Yotei v 0.1.5 b — Beta
+# Mount Yotei v0.1.5b — Beta
 
-by: Ghozt 910
+by: Ghozt910
 
-Changes since v 0.1.0 b (internal 0.114), based on the current combined
+Changes since v0.1.0b (internal 0.114), based on the current combined
 internal 0.128 build. The public ELF contains the tested internal 0.128 build without binary changes.
 
 ## Added
@@ -22,7 +22,7 @@ internal 0.128 build. The public ELF contains the tested internal 0.128 build wi
 - **Experimental Ghozt Walker guided mode:** follows the game's tracked
   destination, supports nearby-hostile combat handoff and route resumption,
   stops at arrival or repeated obstruction, pauses for manual controls and
-  game interfaces, and stops with R 2. Following goals/NPCs and arrival
+  game interfaces, and stops with R2. Following goals/NPCs and arrival
   stopping were observed live. Interactions and climbing remain assisted.
 - **Current-objective reader:** identifies the active objective and connects
   it to the guided planner, with checks for changed player/profile/load
@@ -44,14 +44,14 @@ defensive and recovery behavior still needs more hostile-encounter testing.
 - A sustained single attack flag can allow a bounded counter opportunity
   instead of monopolizing guard. New threats or damage restore defense.
 - Atsu can approach a distant target while guarding, within obstruction bounds.
-- Disarm recovery tries the previously observed R 2+Square weapon slot first.
+- Disarm recovery tries the previously observed R2+Square weapon slot first.
 - An opened weapon selector can finish despite an attack flag. Actual damage
   cancels selection; the interrupted choice gets one retry.
 - The weapon wheel releases when the game confirms an armed state.
   Attempts remain bounded and the game retains ownership/availability checks.
 - Help explains when Enemies become allies or Undetected may prevent normal
   enemy targeting. Those settings are preserved rather than silently changed.
-- Stop/R 2 cleanup releases pending automatic inputs and weapon selection,
+- Stop/R2 cleanup releases pending automatic inputs and weapon selection,
   including combat-camera cleanup.
 
 ## Startup and menu fixes
@@ -68,10 +68,10 @@ defensive and recovery behavior still needs more hostile-encounter testing.
 
 ## Newly confirmed working
 
-These options already existed in v 0.1.0 b; their status is updated here.
+These options already existed in v0.1.0b; their status is updated here.
 
 - **FOV, cinematic camera and Spyglass:** user-confirmed working.
-- **Graphics overrides:**50 FPS reported in the user's test. A constant
+- **Graphics overrides:** 50 FPS reported in the user's test. A constant
   rate in every scene is not established.
 - **Custom-pin Travel:** working, with multiple live destinations and
   OFF/ON button behavior checked. Further improvement remains planned.
@@ -104,7 +104,7 @@ Game build: **PPSA26344 / 02.002.000**. Firmware **10.01** was development-teste
 Other combinations remain unverified.
 
 The current combined build passes the full offline regression suite and
-was loaded on the test PS 5. Previous mods remain included. These results
+was loaded on the test PS5. Previous mods remain included. These results
 do not establish every feature in every story state or on every console.
 
 ## Report a bug
