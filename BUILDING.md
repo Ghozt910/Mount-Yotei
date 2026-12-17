@@ -1,6 +1,6 @@
 # Building the beta
 
-Public release: **v0.1.0b**. Internal source/build number: **0.114**.
+Public release: **v0.1.5b**. Internal source/build number: **0.128**.
 
 The corresponding source archive preserves the workspace layout expected by the build scripts. It includes the custom menu sources, generated headers, original native helper sources and the adapted open-source renderer/loader dependencies. It excludes local console logs, saves, captured media, research dumps and credentials.
 
@@ -19,6 +19,6 @@ bash work/ghost-menu/verify.sh
 
 The resulting combined payload is `work/ghost-menu/GHOST-Menu.elf`. Generated helper headers are included so the main build has the same inputs as the release. Individual `build-*.sh` scripts retain the source build paths for those helpers.
 
-`prepare.py` intentionally retains the internal number 114 for renderer markers and transport identifiers. The public filename and release tag are `Mount-Yotei-v0.1.0b.elf` and `v0.1.0b`.
+`prepare.py` intentionally retains the internal number 128 for renderer markers and transport identifiers. The public filename and release tag are `Mount-Yotei-v0.1.5b.elf` and `v0.1.5b`.
 
 This beta's live verification covers the configuration listed in README.md. Building successfully does not establish compatibility with another game version or firmware.

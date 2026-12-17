@@ -2,106 +2,97 @@
 
 ### by: Ghozt910
 
-**v0.1.0b · Beta**
+**v0.1.5b · Beta**
 
 A controller-operated PS5 mod menu for **Ghost of Yōtei**. Customize gameplay, manage inventory, adjust the world and record cinematic camera shots from one combined ELF.
 
-![Mount Yotei main menu in live Ghost of Yōtei gameplay](main-menu.png)
+![Mount Yotei main menu in live gameplay](main-menu.png)
 
-*Real capture of this beta running on the 10.01 development console, December 14, 2026. Cropped to the gameplay area; the menu image illustrates the interface, not verification of every option.*
+*Real gameplay capture from the 10.01 development console, December 14, 2026. The screenshot shows the interface, not verification of every option.*
 
 ## Download
 
-Get **Mount-Yotei-v0.1.0b.elf** from the [v0.1.0b beta release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.0b). The release also provides checksums and corresponding source.
+Download **Mount-Yotei-v0.1.5b.elf**, its corresponding source ZIP and SHA256SUMS from the [v0.1.5b beta release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.5b).
 
-**Beta status:** some features are still experimental. Included menu options do not mean every behavior has passed live testing.
+This update uses tested internal build **0.128**, renamed without changing the binary. The [v0.1.0b release](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.0b) remains available.
+
+## What changed since v0.1.0b
+
+- **Ghost Flowers (NG+):** Inventory → Resources, below Flowers and above Sake. Includes custom amount controls, the 999,999 lock and All resources support. The live menu/balance and offline amount checks passed; currency was not changed during the live check.
+- **Charm descriptions:** all 125 listed charms have effect descriptions. Long help cycles through readable whole-word pages every six seconds.
+- **Experimental Ghozt Walker:** guided destination/NPC following, nearby combat handoff, route resumption, arrival/obstruction stopping, manual-input pause and R2 stop. Current-objective information is connected to the guided planner. Full story/Platinum completion is unfinished.
+- **Auto Fight:** changes to excessive guarding, counter windows, pressure dodges, target validation, guarded approach and bounded weapon-selector recovery. Newest tactics still need broader hostile-encounter testing.
+- **Startup/menu fixes:** renderer-port collision fix, protocol consistency checks and expanded resource/status validation.
+
+Read the full [release notes](RELEASE-NOTES.md) and [feature status](FEATURE-STATUS.md).
+
+## Working and unfinished features
+
+✅ = observed or tester-confirmed; 🟡 = implemented with limits; ❌ = unfinished.
+
+| Status | Feature | Current scope |
+| --- | --- | --- |
+| ✅ | Menu / controls / appearance | Touchpad surface double-tap, navigation, resizing, fonts and complete closing checked. |
+| ✅ | Money / resources | Custom amounts and refills tested. Ghost Flowers added for NG+; unavailable balances show --. |
+| ✅ | Ammo / no reload | Tested with Tanegashima, Tanzutsu, Hankyu and Yumi. |
+| ✅ | Techniques / Ghost Stance | Altar/Wolf learning and Stance refill confirmed. |
+| ✅ | Clock / time | Digital/analog clock, position, size, fitted background and time selection checked. |
+| ✅ | Character visuals | Clean removes mud; character and equipped gear fade together. |
+| ✅ | FOV / cinematic camera / Spyglass | User confirmed working. |
+| ✅ | Graphics overrides | 50 FPS reported in testing; actual performance depends on the scene. |
+| ✅ | Custom-pin Travel | Working with tested destinations and OFF/ON behavior; improvements remain planned. |
+| ✅ | Rain / wind / transitions | Rain, strong wind, splashes and gradual weather/camera stopping confirmed. |
+| 🟡 | Unlocks / map reveal | Story prerequisites and individual entries still need checks. Reveal Map can fail on the first press and succeed on the second. |
+| 🟡 | Auto Fight | Attacks, R2 stop and unarmed-to-Katana recovery observed. Latest guard/recovery tactics need more live checks. |
+| 🟡 | Ghozt Walker guided mode | Goal/NPC following and arrival stopping observed. Interactions, climbing, choices and some destinations require help. |
+| 🟡 | Movement / other player options | Super Jump, Super Run, No clip, routes, Spirit, slow motion, detection and frost need broader coverage. |
+| ❌ | Full completion automation | Automatic story, side quests, offline DLC and Platinum completion are unfinished. |
+| ❌ | Advanced combat | Item-aware throwables, dropped-weapon pickup, every-technique tactics and reliable unprotected survival are unfinished or unverified. |
+| ❌ | Requested snow / lightning | White accumulation over ground, trees and roofs, and reliable thick sky-wide 1–2 second lightning are unfinished. |
 
 ## Loading guide and gameplay showcase
 
 [**Watch the Skylar-narrated showcase on YouTube**](https://youtu.be/4K89vWErdsQ) · [Download the MP4](https://github.com/Ghozt910/Mount-Yotei/releases/download/v0.1.0b/Mount-Yotei-v0.1.0b-Skylar-Showcase.mp4)
 
-This 7:51 video explains loading and controls, then demonstrates character movement, visual effects, inventory choices, weather, cinematic cameras and Spyglass in real PS5 gameplay. Narration: **Cartesia Skylar – Friendly Guide (Sonic 3.6)**. Auto Fight and Ghozt Walker are menu previews here; unfinished features are labelled. The video checksum is included in the release as `Showcase-SHA256SUMS.txt`.
-
-## What works and what does not
-
-**✅ Confirmed** means observed during development or confirmed by the tester. **🟡 Beta** means implemented but partly tested or limited. **❌ Unfinished** means it should not be relied on as a working feature.
-
-| Status | Feature | What downloaders should expect |
-| --- | --- | --- |
-| ✅ | Menu and basic controls | Touchpad surface double-tap opener; D-pad, X and Circle navigation. |
-| ✅ | Money and resources | Custom amount editors and refill options were tested. |
-| ✅ | Unlimited ammo / no reload | Tested with Tanegashima, Tanzutsu, Hankyu and Yumi. |
-| ✅ | Altar / Wolf techniques | The tester successfully learned both types with the reward options enabled. |
-| ✅ | Clock / time selection | Digital and analog clocks; position, size and background controls; select time then press X. |
-| ✅ | Menu appearance | Size/layout fixes, fonts and enabled-value styling were checked. |
-| ✅ | Clean character / visual invisibility | Clean removed mud; Atsu and attached equipment faded together. |
-| ✅ | Ghost Stance | The tester confirmed the refill working. |
-| ✅ | Auto Fight recovery | A live trial switched from unarmed to Katana and resumed attacks; R2 stop was confirmed. |
-| ✅ | Basic weather / cinematic transitions | Rain, strong wind, rain splashes and gradual weather/camera stop were confirmed. |
-| 🟡 | Auto Fight tactics | Guard/heal logic exists; timing, survival and varied encounters need more live checks. |
-| 🟡 | Movement / auto routes | Super Jump, Super Run, No clip and auto travel need broader testing; navigating every obstacle is not guaranteed. |
-| 🟡 | Unlocks / map reveal | Story prerequisites, individual entries, shop locations and fresh-New-Game behavior can still limit results. |
-| 🟡 | FOV / cinematic shots / Spyglass | Implemented; some shots, lens behavior and extended zoom limits need more testing. |
-| 🟡 | Graphics frame-cap overrides | Raising the cap was observed; a fixed 50 or 60 FPS is not guaranteed. |
-| 🟡 | Other player / world options | Spirit, aim slow motion, detection suppression, frost persistence and some weather effects need further checks. |
-| ❌ | Ghozt Walker | Full story play and Platinum completion are not implemented. |
-| ❌ | Advanced combat automation | Item-aware throwables, dropped-weapon retrieval and all-technique tactics are unfinished. |
-| ❌ | Snow accumulation / specified lightning | White snow covering ground, trees and roofs, plus reliable sky-wide 1–2 second lightning, are unfinished. |
-| ❌ | Travel to any custom pin | Arbitrary pinned-location fast travel is not confirmed working; the game can still require a valid destination. |
-
-These results are feature-specific. **The 7.01 report confirms the menu works on that console; it does not verify every row above on 7.01.** See [FEATURE-STATUS.md](FEATURE-STATUS.md) for test scope and known issues.
+The 7:51 video demonstrates the earlier v0.1.0b release: loading, controls, movement, visual effects, inventory, weather, cameras and Spyglass. Narration: **Cartesia Skylar – Friendly Guide (Sonic 3.6)**. Auto Fight and Ghozt Walker are menu previews in that recording. It is not a demonstration of every v0.1.5b change.
 
 ## Compatibility
 
-| Component | Tested configuration |
+| Component | Tested scope |
 | --- | --- |
-| PS5 FAT, firmware 7.01 | User reported working on December 14, 2026; detailed feature checks pending |
-| PS5, firmware 10.01 | Live-tested development configuration |
-| PS5 Pro, firmware 13.60 | Menu and selected movement, visual and camera demonstrations recorded December 15, 2026; full feature checks pending |
-| Game title ID | PPSA26344 |
-| Game version | 02.002.000 |
+| PS5 FAT, firmware 7.01 | User reported the menu working; detailed feature checks pending |
+| PS5, firmware 10.01 | Development-tested configuration |
+| PS5 Pro, firmware 13.60 | Selected menu, movement, visual and camera demonstrations recorded |
+| Firmware 13.60, additional tests | Standalone startup/menu, guided movement and Travel tested on selected consoles |
+| Game | PPSA26344 / 02.002.000 |
 
-PS5 Slim 13.60 tests are pending. The Pro 13.60 showcase verifies selected demonstrations, not every feature. Other firmware and game builds are **not verified**; the tested versions do not establish support for every version between them. You need an existing compatible homebrew environment, an ELF loader and a running debug service. They are not included in this download.
-
-## Menu sections
-
-- **Player:** health and protection, combat and aiming, stealth, movement, techniques and character effects.
-- **Inventory:** custom money/resource amounts, ammunition and category or individual equipment unlocks.
-- **Auto:** walking, running, horse riding and experimental Auto Fight.
-- **World:** time, freeze time, weather and map options.
-- **Misc:** camera controls, cinematic shots, Spyglass zoom and Travel.
-- **Settings:** menu appearance, clock and waypoint displays, controls, graphics and saved preferences.
+These tests do not establish every model, feature or firmware between those versions. Other combinations, including full Slim-specific coverage, remain unverified. An existing compatible homebrew environment, ELF loader and debug service are required and are not included.
 
 ## Quick start
 
 1. Start your debug service and open the supported game in normal gameplay.
-2. Send or load **Mount-Yotei-v0.1.0b.elf** using your existing ELF loader.
-3. **Double-tap the touchpad surface** to open or close the menu. Do not press the touchpad down.
-4. Navigate with the **D-pad**, press **X** to apply and **Circle** to return. Circle closes the menu from its main page.
-5. **R2 stops Auto Fight, automatic movement and cinematic camera modes.**
+2. Load **Mount-Yotei-v0.1.5b.elf** with your existing loader.
+3. **Double-tap the touchpad surface** to open/close. Do not click it down. The old L1 + Square opener is disabled.
+4. **D-pad** selects/changes values, **X** applies, **Circle** returns or closes from the main page.
+5. **R2 stops Auto Fight, Ghozt Walker, auto movement and cinematic camera modes.**
 
-See [HOW-TO-LOAD.md](HOW-TO-LOAD.md) for the full loading guide. The old L1 + Square opener is disabled.
+See [HOW-TO-LOAD.md](HOW-TO-LOAD.md). Use Settings → Stop and unload mod before replacing an active instance.
 
-## Auto Fight update
+## Menu sections
 
-The controller keeps a validated opponent selected, chooses heavy attacks in response to block intent, checks low health and available Spirit, and tries alternate weapon-selector slots when Atsu is unarmed.
+- **Player:** health, combat, stealth, movement, techniques and character effects.
+- **Inventory:** money, resources, ammunition, category/individual equipment unlocks and shop stock.
+- **Auto:** walking, running, horse riding, Auto Fight and experimental Ghozt Walker.
+- **World:** time, weather and map options.
+- **Misc:** camera, cinematic shots, Spyglass and Travel.
+- **Settings:** menu appearance, clock/waypoint displays, controls, graphics and saved preferences.
 
-Live testing verified an automatic **unarmed → Katana** switch followed by resumed attacks while the physical controller was released. Defensive timing and healing still need further live checks.
+## Important beta limits
 
-## Known limits
-
-- Precise parries, unblockable-attack handling, throwable selection, dropped-weapon retrieval and all-technique tactics are unfinished or unverified.
-- **Ghozt Walker full story/Platinum automation is not implemented.**
-- White snow coverage on ground, trees and roofs is unfinished. Weather and time-change transitions remain experimental.
-- Custom-pin Travel and fresh-New-Game unlock behavior are not guaranteed across all locations and story states.
-- Unlock actions can change saved inventory or progress. Keep a backup before using them.
-
-The public release label is **v0.1.0b**. Its ELF is the tested internal build **0.114**, unchanged by the public filename.
+Unlock actions can change inventory/progress; back up your save first. A named option or passing offline test does not prove every story state works. Explicit time changes can cause exposure flashes; wet-ground/water effects are inconsistent. **Save settings stores mod preferences; automatic GAME saving is not included.** Ghozt Walker is not a start-to-Platinum player.
 
 ## Credits and license
 
 Project direction, menu design and gameplay testing: **Ghozt910**. Development assistance: **OpenAI Codex**.
 
-The renderer and loader reuse open-source homebrew components. See [CREDITS.md](CREDITS.md), the retained upstream notices and [LICENSE](LICENSE). Code is distributed under **GPL-3.0-or-later**; third-party material retains its own terms.
-
-This is an independent project, not affiliated with Sony Interactive Entertainment or Sucker Punch Productions. Ghost of Yōtei and PlayStation names belong to their respective owners.
+See [CREDITS.md](CREDITS.md), [BUILDING.md](BUILDING.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [LICENSE](LICENSE). Code is GPL-3.0-or-later; third-party material retains its own terms. Independent project; not affiliated with Sony Interactive Entertainment or Sucker Punch Productions.

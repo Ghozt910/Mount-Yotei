@@ -1,44 +1,108 @@
-# Mount Yotei v0.1.0b — Beta
+# Mount Yotei v 0.1.5 b — Beta
 
-by: Ghozt910
+by: Ghozt 910
 
-Download **Mount-Yotei-v0.1.0b.elf** below. The matching source ZIP and SHA256 checksums are included.
+Changes since v 0.1.0 b (internal 0.114), based on the current combined
+internal 0.128 build. The public ELF contains the tested internal 0.128 build without binary changes.
 
-## Read before downloading
+## Added
 
-This is an experimental beta, internal build 0.114. See the [feature status](https://github.com/Ghozt910/Mount-Yotei/blob/main/FEATURE-STATUS.md) for exact test scope, the [loading guide](https://github.com/Ghozt910/Mount-Yotei/blob/main/HOW-TO-LOAD.md) for setup and the [credits](https://github.com/Ghozt910/Mount-Yotei/blob/main/CREDITS.md) for open-source foundations and licenses.
+- **Ghost Flowers (NG+):** added under Inventory → Resources, directly
+  below Flowers and above Sake. Supports custom amounts and the 999,999
+  lock, and is included in All resources. The list now has 15 resource
+  groups plus All resources, with all 16 rows visible at the tested size.
+  Amount/lock behavior passes offline checks; the live menu and balance
+  were verified without changing the user's currency.
+- **Charm effects:** all 125 listed charm choices now explain their actual
+  effects using the installed English descriptions. Values supplied only
+  at runtime are omitted and the help refers users to Gear for those values.
+- **Readable long help:** long descriptions cycle through whole-word
+  pages every six seconds inside the tray. Changing the highlighted
+  option resets the page. Both pages were observed in gameplay.
+- **Experimental Ghozt Walker guided mode:** follows the game's tracked
+  destination, supports nearby-hostile combat handoff and route resumption,
+  stops at arrival or repeated obstruction, pauses for manual controls and
+  game interfaces, and stops with R 2. Following goals/NPCs and arrival
+  stopping were observed live. Interactions and climbing remain assisted.
+- **Current-objective reader:** identifies the active objective and connects
+  it to the guided planner, with checks for changed player/profile/load
+  state. Objective-change checks reduce reuse of an old destination; some
+  objectives still need better target selection. No quest/trophy completion
+  is inferred from merely arriving at a point.
 
-![Real Mount Yotei beta menu capture](https://raw.githubusercontent.com/Ghozt910/Mount-Yotei/main/main-menu.png)
+## Auto Fight improvements — experimental
 
-*Captured on the 10.01 development console. This screenshot illustrates the menu; it does not prove that every option is complete.*
+These changes are implemented and pass offline regressions. Their newest
+defensive and recovery behavior still needs more hostile-encounter testing.
 
-## Confirmed
+- Damage taken while guarding can trigger a short directional dodge.
+- Escape pulses respond to overlapping attacks and sustained pressure
+  while disarmed or low on health. Cooldowns prevent continuous dodge spam.
+- Defeated or invalid-health targets are rejected sooner; a dead/invalid
+  player does not receive combat inputs.
+- Guard timing allows a short strike-commitment window between attacks.
+- A sustained single attack flag can allow a bounded counter opportunity
+  instead of monopolizing guard. New threats or damage restore defense.
+- Atsu can approach a distant target while guarding, within obstruction bounds.
+- Disarm recovery tries the previously observed R 2+Square weapon slot first.
+- An opened weapon selector can finish despite an attack flag. Actual damage
+  cancels selection; the interrupted choice gets one retry.
+- The weapon wheel releases when the game confirms an armed state.
+  Attempts remain bounded and the game retains ownership/availability checks.
+- Help explains when Enemies become allies or Undetected may prevent normal
+  enemy targeting. Those settings are preserved rather than silently changed.
+- Stop/R 2 cleanup releases pending automatic inputs and weapon selection,
+  including combat-camera cleanup.
 
-- Main menu controls, resizing and clean closing.
-- Custom money/resource editors, unlimited ammo and no reload for Tanegashima, Tanzutsu, Hankyu and Yumi.
-- Altar/Wolf technique learning, Ghost Stance refill, clocks and time-selection behavior.
-- Clean removes mud; visual invisibility affects Atsu and attached gear.
-- Rain, strong wind, rain splashes and gradual weather/camera stopping.
-- Auto Fight attacks, R2 stop, and an automatic unarmed-to-Katana switch followed by resumed attacks in a live trial.
+## Startup and menu fixes
 
-## Limited / needs further checks
+- Fixed a renderer-port collision that could prevent a replacement build
+  from displaying its menu while an older renderer remained resident.
+- Added startup/protocol-version consistency checks.
+- Updated menu status, help and packet validation for guided Walker mode
+  and the expanded resource list.
+- Unavailable resource counts display as --. A Ghost-Flowers-only request
+  fails if that currency is unavailable in the active profile.
+- Existing saved resource locks retain their meaning and scope after the
+  new resource is added and moved.
 
-- Auto Fight defense/heal timing, movement and auto routes, FOV/camera/extended zoom, some unlock/map options and other player effects.
-- Graphics cap overrides can raise FPS; a locked 50/60 FPS in Quality or Ray Tracing is not guaranteed.
-- Some time changes can flash or alter exposure. The reported 3 PM white-cutscene case needs further regression testing.
+## Newly confirmed working
 
-## Unfinished / not established working
+These options already existed in v 0.1.0 b; their status is updated here.
 
-- Ghozt Walker full story/Platinum automation.
-- Item-aware throwables, dropped-weapon retrieval and all-technique combat.
-- White snow accumulation over ground, trees and roofs; requested reliable sky-wide lightning lasting 1–2 seconds.
-- Fast travel to every arbitrary custom map pin. Game destination/story requirements can still apply.
+- **FOV, cinematic camera and Spyglass:** user-confirmed working.
+- **Graphics overrides:**50 FPS reported in the user's test. A constant
+  rate in every scene is not established.
+- **Custom-pin Travel:** working, with multiple live destinations and
+  OFF/ON button behavior checked. Further improvement remains planned.
+- **Firmware 13.60:** standalone startup/menu, guided movement and Travel
+  tested on selected consoles. This does not establish every model or firmware.
 
-## Compatibility
+## Known issues / unfinished
 
-- **PS5 firmware 10.01:** development/live-tested configuration.
-- **PS5 FAT firmware 7.01:** reported working by the tester; not every feature has been checked on it.
-- **PS5 Pro 13.60 / PS5 Slim 13.60:** pending.
-- Game build: **PPSA26344 / 02.002.000**. Other builds and intervening firmware versions are unverified.
+- **Reveal Map:** the first press can report unavailable; the second press
+  reports the map revealed. This first-press issue remains open.
+- **Ghozt Walker:** full automatic story, side quests, offline DLC and
+  Platinum completion remain unfinished. Climbing, interactions, dialogue
+  choices and some destination handling still require help.
+- **Advanced combat:** precise parries, reliable survival without protection,
+  item-aware throwables, dropped-weapon pickup and every-technique tactics
+  are not established working.
+- **Weather:** actual white coverage over ground, trees and roofs, plus
+  reliable thick sky-wide lightning lasting 1–2 seconds, remain unfinished.
+  Wet-ground/water-ripple consistency and time-change exposure flashes
+  still need work.
+- **Unlocks:** individual story-gated merchant/dye-house locations, remaining
+  sword-kit acquisition paths and complete fresh-New-Game/persistence
+  coverage remain unfinished or incompletely verified.
+- Automatic GAME saving is not included. Save settings stores mod preferences.
 
-Open/close with a **touchpad surface double-tap**. Use D-pad / X / Circle. R2 stops Auto Fight, auto movement and cinematic modes. Existing homebrew, ELF loader and debug service are required; they are not included. Back up saves before inventory/progression actions.
+## Compatibility and validation
+
+Game build: **PPSA 26344 /02.002.000**. Firmware 10.01 was development-tested;
+FAT 7.01 is user-reported working; firmware 13.60 has additional live tests.
+Other combinations remain unverified.
+
+The current combined build passes the full offline regression suite and
+was loaded on the test PS 5. Previous mods remain included. These results
+do not establish every feature in every story state or on every console.

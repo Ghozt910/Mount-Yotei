@@ -1,4 +1,4 @@
-# How to load Mount Yotei v0.1.0b
+# How to load Mount Yotei v0.1.5b
 
 by: Ghozt910
 
@@ -11,7 +11,7 @@ by: Ghozt910
 
 ## Load the ELF
 
-1. Download **Mount-Yotei-v0.1.0b.elf** from [Releases](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.0b).
+1. Download **Mount-Yotei-v0.1.5b.elf** from [Releases](https://github.com/Ghozt910/Mount-Yotei/releases/tag/v0.1.5b).
 2. Use your existing payload loader's **Upload / Send ELF** control to select the file and send it to your PS5. If you use a PC sender, enter your own PS5's address and your loader's configured port.
 3. Alternatively, if you already use ChickHEN's payload folder, place the ELF in **/data/chickHEN/payloads/** and launch it from that loader.
 4. Wait for the **Mount Yotei / by: Ghozt910** loaded notification. Load one instance at a time.
@@ -56,4 +56,4 @@ Use **Settings → Stop and unload mod** when finished. After restarting the PS5
 
 ## Verify the download
 
-Compare the file's SHA256 with **SHA256SUMS.txt** from the same release. Public release **v0.1.0b** uses internal build **0.114**.
+Compare the file's SHA256 with **SHA256SUMS.txt** from the same release. Public release **v0.1.5b** uses internal build **0.128**.
