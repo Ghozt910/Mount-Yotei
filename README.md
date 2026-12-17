@@ -58,6 +58,11 @@ The 7:51 video demonstrates the earlier v0.1.0b release: loading, controls, move
 
 ## Compatibility
 
+Game build: **PPSA26344 / 02.002.000**. Firmware **10.01** was development-tested;
+**FAT 7.01** is user-reported working; firmware **13.60** has additional live tests.
+Other combinations remain unverified.
+
+
 | Component | Tested scope |
 | --- | --- |
 | PS5 FAT, firmware 7.01 | User reported the menu working; detailed feature checks pending |
@@ -96,3 +101,7 @@ Unlock actions can change inventory/progress; back up your save first. A named o
 Project direction, menu design and gameplay testing: **Ghozt910**. Development assistance: **OpenAI Codex**.
 
 See [CREDITS.md](CREDITS.md), [BUILDING.md](BUILDING.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [LICENSE](LICENSE). Code is GPL-3.0-or-later; third-party material retains its own terms. Independent project; not affiliated with Sony Interactive Entertainment or Sucker Punch Productions.
+
+## Report a bug
+
+[Open a GitHub bug report](https://github.com/Ghozt910/Mount-Yotei/issues/new?template=bug_report.yml). Include your firmware, console model, game build, reproduction steps and expected/actual behavior. A screenshot or short clip helps; remove private addresses and account details.

@@ -123,8 +123,8 @@ These options already existed in v 0.1.0 b; their status is updated here.
 
 ## Compatibility and validation
 
-Game build: **PPSA 26344 /02.002.000**. Firmware 10.01 was development-tested;
-FAT 7.01 is user-reported working; firmware 13.60 has additional live tests.
+Game build: **PPSA26344 / 02.002.000**. Firmware **10.01** was development-tested;
+**FAT 7.01** is user-reported working; firmware **13.60** has additional live tests.
 Other combinations remain unverified.
 
 The current combined build passes the full offline regression suite and
@@ -132,3 +132,7 @@ was loaded on the test PS 5. Previous mods remain included. These results
 do not establish every feature in every story state or on every console.
 
 Please report firmware, game version, feature name and reproduction steps. Keep save backups before inventory/progression actions.
+
+## Report a bug
+
+Found a problem? [Open a GitHub bug report](https://github.com/Ghozt910/Mount-Yotei/issues/new?template=bug_report.yml). Include firmware, console model, game build, steps to reproduce and what happened. Remove private addresses or account details from screenshots.
